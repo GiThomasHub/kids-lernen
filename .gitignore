@@ -1,0 +1,31 @@
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Secrets (aktuell braucht dieses Projekt keine -- Vorsorge trotzdem drin)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Claude Code (persoenlich)
+.claude/settings.local.json
+CLAUDE.local.md
+
+# Editor / OS
+.vscode/*
+!.vscode/settings.json
+.idea/
+.DS_Store
+Thumbs.db
+*:Zone.Identifier

@@ -1,0 +1,11 @@
+# Das Repo legt die Zeilenenden fest, unabhaengig von core.autocrlf des Rechners.
+* text=auto eol=lf
+
+# Setup-Skript muss ausfuehrbar und mit LF bleiben
+setup.sh text eol=lf
+
+# Binaerdateien nie veraendern
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
